@@ -16,6 +16,8 @@
 | 神马搜索（签到有收益） | [@smss](https://t.me/smss?start=spread_629488182) | 发送词语即可搜索关联群组与频道资源，连续签到一周送 3 USDT |
 | 快搜 | [@kuai](https://t.me/kuai?start=a_3B44YPB) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻：[广告优惠](https://t.me/kuai?start=ad_3B44YPB) |
 | 超级索引 | [@CJSY](https://t.me/CJSY?start=7202424896) | 发送词语即可搜索关联群组与频道资源 |
+| 中文索引 | [@TeleTop123Bot](https://t.me/TeleTop123Bot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| 极速搜索 | [@jsjs](https://t.me/jsjs?start=ref294CA1F6) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 萝卜搜索 | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 积木搜索 | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 蚂蚁搜索 | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
