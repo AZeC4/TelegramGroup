@@ -13,14 +13,15 @@
 | :--- | :---: | :--- |
 | SOSO 机器人 | [@soso](https://t.me/soso?start=a_7202424896) | 先改成中文用户名再搜索群组/频道/视频，带 "SOSO" 后缀可赚取 0.5 USDT，投放广告：[广告优惠](https://t.me/SosoCnBot?start=usecode_ad888) |
 | JISO 机器人 | [@jiso](https://t.me/jiso?start=a_7202424896) | 搜索群、频道、影视、音乐、新闻等内容 |
-| 神马搜索（签到有收益） | [@smss](https://t.me/smss?start=spread_629488182) | 发送词语即可搜索关联群组与频道资源，连续签到一周送 3 USDT |
+| 神马搜索 | [@smss](https://t.me/smss?start=spread_629488182) | 发送词语即可搜索关联群组与频道资源，连续签到一周送 3 USDT |
 | 快搜 | [@kuai](https://t.me/kuai?start=a_3B44YPB) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻：[广告优惠](https://t.me/kuai?start=ad_3B44YPB) |
 | 超级索引 | [@CJSY](https://t.me/CJSY?start=7202424896) | 发送词语即可搜索关联群组与频道资源 |
 | 中文索引 | [@TeleTop123Bot](https://t.me/TeleTop123Bot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| 蚂蚁搜索 | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| 微搜 | [@weiso](https://t.me/weiso?start=a_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 极速搜索 | [@jsjs](https://t.me/jsjs?start=ref294CA1F6) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 萝卜搜索 | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 积木搜索 | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
-| 蚂蚁搜索 | [@antSeekBot](https://t.me/antSeekBot?start=ref_NzIwMjQyNDg5Ng) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 搜索群 | [@sousou20w](https://t.me/sousou20w) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 搜索群 | [@jiso5173](https://t.me/jiso5173) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 电报搜索群 | [@seseccavsese](https://t.me/seseccavsese) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
