@@ -375,8 +375,6 @@ api-hash: a3406de8d171bb422bb6ddf3bbd800e2
 
 | 名字 | 链接 | 功能描述 |
 | :--- | :---: | :--- |
-| AI 去衣机器人 | [@Xai1314bot](https://t.me/Xai1314bot?start=NJOTH8D6MF7PYIL8) | AI 换装/换脸/视频换脸，一键生成 |
-| AI 去衣机器人（黑科技） | [@Xai1314bot](https://t.me/Xai1314bot?start=U0HSDEJM1525Y3AF) | 黑科技 AI 智能机器人，一键去衣换装换脸/视频换脸，采用最新 AI 模型无需建模 |
 | ChatGPT 会员开通机器人 | [@GoAiOpenBot](https://t.me/GoAiOpenBot?start=ref_8105886270) | 一个好用的 ChatGPT 会员开通机器人，低价秒开 |
 | 公益 Plus Team 升级助手 | [@gptnocard_bot](https://t.me/gptnocard_bot?start=inv_Er0FHvKeelI) | 全自动 ChatGPT Plus/Team 母号激活，免费体验 |
 | 查特皮皮鸡 | [@ZUOLUOTV_AI_BOT](https://t.me/ZUOLUOTV_AI_BOT) | 基于 OpenAI 和 Google Cloud AI Platform 的 Anti-Spam 机器人，可以有效过滤文字、图片、贴纸等垃圾广告 |
