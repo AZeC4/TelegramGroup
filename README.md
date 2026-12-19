@@ -25,6 +25,7 @@
 | 搜索群 | [@sousou20w](https://t.me/sousou20w) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 搜索群 | [@jiso5173](https://t.me/jiso5173) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 电报搜索群 | [@seseccavsese](https://t.me/seseccavsese) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
+| 搜罗搜索（拉新与广告分成） | [@souluo1bot](https://t.me/souluo1bot?start=sh_azec4) | 54万+中文群组/频道与夸克百度网盘直链搜索，支持 /check 查频道假粉率与合约溯源（拉新 $0.20/人 + 70%~80% USDT 分成） |
 | ~~极搜JiSou~~| ~~[@jisou](https://t.me/jisou2?start=a_7202424896)~~ | 已注销 |
 | 账号星球 | [accountboy.com](https://accboy9tgge.acceboy.com/) | 海外账号：境外 Apple ID、Google 账号、Telegram、X（推特）、TikTok、Instagram、Facebook、Discord 等社交与通讯账号，优惠券：tgg666 |
 | 🚀机场导航 | [@vpndaohang](https://www.vpndaohang.com) | 2026年最新低价高速机场推荐、机场大全、VPN导航、机场导航 |
