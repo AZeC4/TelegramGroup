@@ -1340,6 +1340,7 @@ api-hash: a3406de8d171bb422bb6ddf3bbd800e2
 ### 2. 软件 / 应用 频道
 
 - App 限免精选: <https://t.me/appfans>
+- 咩咩iOS限免（每日精选 iOS App 限时免费与降价信息）: <https://t.me/yangmao_ios>
 - iOS Releases: <https://t.me/iOSUpdates>
 - 限时免费 LimitFree: <https://t.me/limitfree>
 - App 限免 & TestFlight & 资讯聚合: <https://t.me/Appcn>
@@ -1607,6 +1608,9 @@ api-hash: a3406de8d171bb422bb6ddf3bbd800e2
 - 科技圈的日常: <https://t.me/misakatech>
 - 免费资源网络社群 Free Group: <https://t.me/Free_Group>
 - 好物 羊毛收割机: <https://t.me/ZH_wool>
+- 羊毛工具箱（汇总薅羊毛工具与实用技巧，助你轻松省钱）: <https://t.me/yangmao_tools>
+- 咩咩游戏限免（精选游戏限时免费与折扣信息，不错过好游戏）: <https://t.me/yangmao_games>
+- 咩咩好价（每日分享电商好价与优惠活动，买得更划算）: <https://t.me/yangmao_deals>
 - Λ-Reading: <https://t.me/GoReading>
 - 网络安全中心: <https://t.me/tgdailigg>
 - iOS 越狱插件更新信息: <https://t.me/Jailbreak_Tweaks>
