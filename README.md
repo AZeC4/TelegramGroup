@@ -23,6 +23,7 @@
 | 极速搜索 | [@jsjs](https://t.me/jsjs?start=ref294CA1F6) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 萝卜搜索 | [@Robosearchbot](https://t.me/Robosearchbot?start=7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
 | 积木搜索 | [@jimux](https://t.me/jimux?start=ref_7202424896) | 帮你发现有趣群组、频道、视频、音乐、电影、新闻 |
+| 秒搜 | [@miao6bot](https://t.me/miao6bot?start=seo) | Telegram 中文搜索机器人，发送关键词搜索公开群组、频道、视频与资源，支持频道/群组/视频/图片/文字筛选；收录 3,830万+ 公开帖子、1,340万+ 视频、13.9万+ 频道与群组；网页版：[miao6bot.cc](https://miao6bot.cc/) |
 | 搜索群 | [@sousou20w](https://t.me/sousou20w) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 搜索群 | [@jiso5173](https://t.me/jiso5173) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
 | 电报搜索群 | [@seseccavsese](https://t.me/seseccavsese) | 可以在里面搜索你想要的一切（加群要过人机校验，防止刷子） |
