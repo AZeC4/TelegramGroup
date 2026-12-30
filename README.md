@@ -2,6 +2,7 @@
 【电报推荐】10000+ 优质Telegram群组、Telegram频道推荐、频道和机器人，全网最全的电报导航，精心筛选，让您轻松玩转Telegram。<br>
   ❗️严禁中国大陆用户使用，请遵守当地法律法规，一切产生的法律问题，均与本项目无关❗️<br>
  <a>Telegram中文频道:</a> <a href="https://t.me/tgcn_wiki">@tgcn_wiki</a>  <a>官方网站:</a> <a href="https://dianbaodaohang.com">https://dianbaodaohang.com</a>  <a>中文讨论群:</a> <a href="https://t.me/tgcn_chat">@tgcn_chat</a><br>
+  <a href="https://x.com/itgoyo" title="X @itgoyo"><img src="https://img.shields.io/badge/-@itgoyo-000000?style=flat-square&amp;logo=x&amp;logoColor=white&amp;v=2" alt="X @itgoyo"></a>
   <br>
 </div>
 
